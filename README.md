@@ -1,5 +1,5 @@
-# openclaw-gateway（WSL 自用流程）
-
+# openclaw-gateway网络配置（WSL 自用流程）
+## 环境：Windows + WSL + Docker Desktop + Clash（TUN 模式）
 ## 0. 前提
 - Windows 开 Clash（TUN 模式）
 - Docker Desktop = Running
